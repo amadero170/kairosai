@@ -162,8 +162,8 @@
   "Nav": {
     "growth": "Atención de leads",
     "operational": "Inicio",
-    "cta": "Agenda tu diagnóstico",
-    "build": "Qué construimos",
+    "cta": "Agenda una plática",
+    "build": "Qué hacemos",
     "method": "Cómo trabajamos",
     "cases": "Casos",
     "menu": "Abrir menú"
@@ -284,7 +284,7 @@
     "titleHighlight": "trabajamos",
     "steps": {
       "diagnosis": {
-        "title": "Diagnóstico",
+        "title": "Plática inicial",
         "time": "30 min",
         "description": "Mapeamos dónde se rompe tu servicio y dónde se fuga la calidad — antes de proponer nada."
       },
@@ -323,17 +323,27 @@
     "Hero": {
       "title": "Que tu empresa opere",
       "titleHighlight": "con datos.",
-      "subtitle": "Entendemos cómo opera tu empresa y encontramos contigo las oportunidades de mayor impacto. Después diseñamos e implementamos el sistema que realmente necesitas.",
+      "subtitle": "Entendemos cómo opera tu empresa y encontramos contigo las oportunidades de mayor impacto. Después diseñamos e implementamos el sistema que realmente necesitas: desde el diagnóstico hasta tenerlo funcionando.",
       "clientsIntro": "Hemos construido sistemas para:",
-      "cta": "Agenda tu diagnóstico",
+      "cta": "Agenda una plática",
       "ctaSecondary": "Ver casos",
       "eyebrow": "Sistemas para empresas en operación"
     },
     "Build": {
       "title": "Lo que",
-      "titleHighlight": "construimos",
+      "titleHighlight": "hacemos",
       "subtitle": "Construimos soluciones a la medida, combinando lo último en IA y software con un profundo entendimiento de tu operación. Incorporamos las tecnologías que pueden generar mayor impacto para tu negocio, aprovechando lo que ya tienes y partiendo de tu realidad actual.",
       "cards": {
+        "diagnostico": {
+          "kicker": "Por dónde empezar",
+          "title": "Diagnóstico de procesos y tecnología",
+          "description": "Para cuando sabes que tus procesos pueden funcionar mejor con mejores sistemas, pero no sabes por dónde empezar. Revisamos tus procesos y tus datos reales, y te entregamos qué resolver primero, cuánto cuesta y qué impacto tiene. Lo implementas con nosotros o con quien tú elijas; si es con nosotros, se te acredita completo.",
+          "includes": [
+            "Mapa de tu proceso",
+            "Dónde se pierde tiempo y dinero",
+            "3 prioridades con impacto y costo"
+          ]
+        },
         "platform": {
           "kicker": "Una sola fuente de verdad",
           "title": "Plataforma de operación",
@@ -367,9 +377,10 @@
           ]
         }
       },
-      "tag": "Qué construimos",
+      "tag": "Qué hacemos",
       "includesLabel": "Incluye",
-      "casesCta": "Ver casos"
+      "casesCta": "Ver casos",
+      "diagnosticoCta": "Agenda una plática"
     },
     "Method": {
       "title": "Un método para decidir con datos:",
@@ -545,7 +556,7 @@
       "title": "Encontremos qué conviene",
       "titleHighlight": "construir primero.",
       "description": "30 minutos. Te llevas las oportunidades de mayor impacto para tu operación.",
-      "cta": "Agenda tu diagnóstico",
+      "cta": "Agenda una plática",
       "emailPrefix": "O escríbenos a"
     }
   },

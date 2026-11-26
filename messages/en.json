@@ -162,8 +162,8 @@
   "Nav": {
     "growth": "Growth Automation",
     "operational": "Operational Automation",
-    "cta": "Book your assessment",
-    "build": "What we build",
+    "cta": "Book a call",
+    "build": "What we do",
     "method": "How we work",
     "cases": "Cases",
     "menu": "Open menu"
@@ -284,7 +284,7 @@
     "titleHighlight": "work",
     "steps": {
       "diagnosis": {
-        "title": "Diagnosis",
+        "title": "Intro call",
         "time": "30 min",
         "description": "We map where your service breaks and where quality leaks — before proposing anything."
       },
@@ -324,19 +324,29 @@
       "eyebrow": "Systems for operating businesses",
       "title": "Run your business",
       "titleHighlight": "on data.",
-      "subtitle": "We understand how your company operates and work with you to find the highest-impact opportunities. Then we design and implement the system you actually need.",
+      "subtitle": "We understand how your company operates and work with you to find the highest-impact opportunities. Then we design and implement the system you actually need: from the assessment to having it up and running.",
       "clientsIntro": "We've built systems for:",
-      "cta": "Book your assessment",
+      "cta": "Book a call",
       "ctaSecondary": "See cases"
     },
     "Build": {
-      "tag": "What we build",
+      "tag": "What we do",
       "title": "What we",
-      "titleHighlight": "build",
+      "titleHighlight": "do",
       "subtitle": "We build custom solutions, combining the latest in AI and software with a deep understanding of your operation. We bring in the technologies that can have the greatest impact on your business, making the most of what you already have and starting from where you are today.",
       "includesLabel": "Includes",
       "casesCta": "See cases",
       "cards": {
+        "diagnostico": {
+          "kicker": "Where to start",
+          "title": "Process & technology assessment",
+          "description": "For when you know better systems could improve your processes, but you're not sure where to start. We review your processes and your real data, and tell you what to fix first, what it costs and what impact it has. Implement it with us or with whoever you choose; if it's with us, it's fully credited.",
+          "includes": [
+            "Map of your process",
+            "Where time and money are lost",
+            "3 priorities with impact and cost"
+          ]
+        },
         "platform": {
           "kicker": "A single source of truth",
           "title": "Operations platform",
@@ -369,7 +379,8 @@
             "CRM sync"
           ]
         }
-      }
+      },
+      "diagnosticoCta": "Book a call"
     },
     "Method": {
       "tag": "How we work",
@@ -545,7 +556,7 @@
       "title": "Let's find what to",
       "titleHighlight": "build first.",
       "description": "30 minutes. You walk away with the highest-impact opportunities for your operation.",
-      "cta": "Book your assessment",
+      "cta": "Book a call",
       "emailPrefix": "Or write to us at"
     }
   },

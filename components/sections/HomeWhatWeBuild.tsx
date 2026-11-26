@@ -8,7 +8,7 @@ import { track } from "@/lib/analytics";
 import Reveal from "./Reveal";
 import { CASES_PAGE } from "./flags";
 
-const cards = ["platform", "automation", "speed"] as const;
+const cards = ["diagnostico", "platform", "automation", "speed"] as const;
 
 export default function HomeWhatWeBuild() {
   const t = useTranslations("Home.Build");
@@ -62,7 +62,15 @@ export default function HomeWhatWeBuild() {
                   </div>
                 </div>
                 <div className="md:pt-1 md:justify-self-end">
-                  {CASES_PAGE ? (
+                  {key === "diagnostico" ? (
+                    <a
+                      href="https://cal.com/kairos-ai/discovery-call"
+                      onClick={() => track("diagnostico_click", { grupo: key })}
+                      className="btn btn-line !px-5 !py-3 !text-sm"
+                    >
+                      {t("diagnosticoCta")} <span className="arr">&rarr;</span>
+                    </a>
+                  ) : CASES_PAGE ? (
                     <Link href={`${casesHref}#${key}`} className="btn btn-line !px-5 !py-3 !text-sm">
                       {t("casesCta")} <span className="arr">&rarr;</span>
                     </Link>
