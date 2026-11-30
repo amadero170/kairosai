@@ -22,7 +22,7 @@ export default function KairosLogo({
       <span className="relative font-semibold tracking-[0.38em] mr-[-0.38em] leading-none">KAIROS</span>
       {subtitle && (
         <span className="relative mt-[0.55em] text-[0.27em] font-medium tracking-[0.255em] mr-[-0.255em] text-ink-2 leading-none whitespace-nowrap">
-          AI &amp; SOFTWARE IMPLEMENTATION
+          AI &amp; SOFTWARE CONSULTING
         </span>
       )}
     </span>
