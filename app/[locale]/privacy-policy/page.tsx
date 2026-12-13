@@ -31,13 +31,13 @@ export default function PrivacyPolicyPage() {
       {/* Content */}
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <h1 className="text-3xl md:text-4xl font-bold text-dark mb-2">Privacy Policy</h1>
-        <p className="text-gray-500 mb-10">Last updated: October 27, 2026</p>
+        <p className="text-gray-500 mb-10">Last updated: December 12, 2026</p>
 
         <div className="prose prose-gray max-w-none space-y-8">
           <section>
             <h2 className="text-xl font-semibold text-dark mb-3">1. Introduction</h2>
             <p className="text-gray-600 leading-relaxed">
-              Kairos Automation (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;), a trade name of Mariana Valdivia Reyes, operates the website kairosautomation.ai, the platform at app.kairosautomation.ai, and custom business systems built and operated for its clients (collectively, the &quot;Service&quot;). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our Service.
+              Kairos Automation (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;), a trade name of Mariana Valdivia Reyes, operates the website kairosautomation.ai, the platforms at app.kairosautomation.ai and panel.kairosautomation.ai, and custom business systems built and operated for its clients (collectively, the &quot;Service&quot;). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our Service.
             </p>
           </section>
 
@@ -68,6 +68,7 @@ export default function PrivacyPolicyPage() {
               <li>Instagram business account information</li>
               <li>WhatsApp Business account information and message content</li>
               <li>Messenger conversation content</li>
+              <li>Ad account information you choose to connect: ad account name and ID, the names and IDs of campaigns, ad sets and ads, and performance metrics (spend, impressions, reach, clicks)</li>
             </ul>
           </section>
 
@@ -79,6 +80,7 @@ export default function PrivacyPolicyPage() {
               <li>Route and deliver messages between you and your customers/guests across connected channels</li>
               <li>Power AI-assisted responses and automated workflows configured by you</li>
               <li>Generate analytics and reports on communication performance</li>
+              <li>Show you which ad campaign started each WhatsApp conversation and the cost per conversation of your campaigns</li>
               <li>Improve and optimize our Service</li>
               <li>Communicate with you about your account and our Service</li>
               <li>Comply with legal obligations</li>
@@ -97,6 +99,7 @@ export default function PrivacyPolicyPage() {
               <li>We use <strong>instagram_business_manage_messages</strong> to send and receive Instagram Direct Messages on your behalf.</li>
               <li>We use <strong>whatsapp_business_messaging</strong> to send and receive WhatsApp messages on your behalf.</li>
               <li>We use <strong>whatsapp_business_management</strong> to manage your WhatsApp Business account configuration.</li>
+              <li>We use <strong>ads_read</strong> to read the ad accounts you connect through Facebook Login for Business: we match the ad ID that Meta includes in WhatsApp messages started from a Click-to-WhatsApp ad with its ad, ad set and campaign names, and we read campaign spend, impressions, reach and clicks to show you the cost per conversation. Access is read-only: we never create, edit, pause or delete ads. This data is shown only to the business that connected the ad account, and you can disconnect it at any time from the panel settings, which stops all further access.</li>
             </ul>
             <p className="text-gray-600 leading-relaxed mt-3">
               We do not sell, lease, or share Meta platform data with third parties for their own purposes. Data obtained from Meta APIs is used solely to provide our Service to you.
